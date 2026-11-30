@@ -1,26 +1,8 @@
 
-#' @title Rendered Width of Unicode \link[base]{character}s
-#' 
-#' @description
-#' To find the rendered width of various Unicode \link[base]{character}s in RGui and IDEs.
-#' 
-#' 
-#' @param x \link[base]{character} scalar or \link[base]{vector}
-#' 
-#' @examples
-#' (x = c('tea\u8336\ub2e4\ub3c4\U1f375\u207a'))
-#' charwidth(x)
-#' x |>
-#'  cli::col_red() |>
-#'  charwidth()
-#'
-#' x = c('tea\u8336\ub2e4\n\ub3c4\U1f375\u207a')
-#' cat(x)
-#' charwidth(x)
-#'  
+# @param x \link[base]{character} scalar or \link[base]{vector}
+  
 #' @keywords unicode utf8 character rendered width
 #' @importFrom cli ansi_strip format_inline
-#' @export
 charwidth <- \(x) {
   x |>
     #format_inline(collapse = FALSE) |> # `collapse` is not working (in the way tzh anticipates) 
