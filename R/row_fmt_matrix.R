@@ -7,9 +7,9 @@
 #' 
 #' @param x \link[base]{character} \link[base]{matrix}
 #' 
-#' @param rownm_justify \link[base]{character} scalar, default value is `'left'`, see the function [ws_fmt()]
+#' @param rownm_justify \link[base]{character} scalar, default value is `'left'`, see the (unexported) function `ws_fmt()`
 #' 
-#' @param justify \link[base]{character} scalar, default value is `'right'`, see the function [ws_fmt()]
+#' @param justify \link[base]{character} scalar, default value is `'right'`, see the (unexported) function `ws_fmt()`
 #' 
 #' @returns
 #' The function [row_fmt_matrix()] returns a \link[base]{character} \link[base]{vector} of the formatted **rows**.

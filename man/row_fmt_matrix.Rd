@@ -9,9 +9,9 @@ row_fmt_matrix(x, rownm_justify = "left", justify = "right")
 \arguments{
 \item{x}{\link[base]{character} \link[base]{matrix}}
 
-\item{rownm_justify}{\link[base]{character} scalar, default value is \code{'left'}, see the function \code{\link[=ws_fmt]{ws_fmt()}}}
+\item{rownm_justify}{\link[base]{character} scalar, default value is \code{'left'}, see the (unexported) function \code{ws_fmt()}}
 
-\item{justify}{\link[base]{character} scalar, default value is \code{'right'}, see the function \code{\link[=ws_fmt]{ws_fmt()}}}
+\item{justify}{\link[base]{character} scalar, default value is \code{'right'}, see the (unexported) function \code{ws_fmt()}}
 }
 \value{
 The function \code{\link[=row_fmt_matrix]{row_fmt_matrix()}} returns a \link[base]{character} \link[base]{vector} of the formatted \strong{rows}.
