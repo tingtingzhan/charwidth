@@ -25,8 +25,10 @@ ws_fmt <- \(x, justify = c('left', 'right')) {
 
 if (FALSE) {
   library(microbenchmark)
-  library(stringr) # stringr::str_dup # 2025-11-03
-  library(stringi) # stringi::stri_dup # 2026-07-30
+  packageDate('stringr') # 2025-11-03
+  packageDate('stringi') # 2026-07-30
+  library(stringr) # stringr::str_dup
+  library(stringi) # stringi::stri_dup
   n = 1e3L
   microbenchmark(
     paste(rep(' ', times = n), collapse = ''), 
